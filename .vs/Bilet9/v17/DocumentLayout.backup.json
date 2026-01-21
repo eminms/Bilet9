@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\II novbe\\Desktop\\Bilet9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|c:\\users\\ii novbe\\desktop\\bilet9\\bilet9\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|solutionrelative:bilet9\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|c:\\users\\ii novbe\\desktop\\bilet9\\bilet9\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|solutionrelative:bilet9\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|c:\\users\\ii novbe\\desktop\\bilet9\\bilet9\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|solutionrelative:bilet9\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|c:\\users\\ii novbe\\desktop\\bilet9\\bilet9\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|solutionrelative:bilet9\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|c:\\users\\ii novbe\\desktop\\bilet9\\bilet9\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|solutionrelative:bilet9\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|c:\\users\\ii novbe\\desktop\\bilet9\\bilet9\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|solutionrelative:bilet9\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|c:\\users\\ii novbe\\desktop\\bilet9\\bilet9\\areas\\admin\\views\\category\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|solutionrelative:bilet9\\areas\\admin\\views\\category\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|c:\\users\\ii novbe\\desktop\\bilet9\\bilet9\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|solutionrelative:bilet9\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|c:\\users\\ii novbe\\desktop\\bilet9\\bilet9\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{554F732B-58D1-4DC1-8FB4-BF498CFCBBB4}|Bilet9\\Bilet9.csproj|solutionrelative:bilet9\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Bilet9\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Bilet9\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAP0AAAAAAAAAAAAAABoBAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T14:10:53.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Bilet9\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Bilet9\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:31:14.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Views\\Category\\Update.cshtml",
+              "RelativeDocumentMoniker": "Bilet9\\Areas\\Admin\\Views\\Category\\Update.cshtml",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Views\\Category\\Update.cshtml",
+              "RelativeToolTip": "Bilet9\\Areas\\Admin\\Views\\Category\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T13:40:55.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bilet9\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "Bilet9\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T13:40:44.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Bilet9\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Bilet9\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T13:40:31.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Bilet9\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Bilet9\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwDwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T13:26:34.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "Bilet9\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "Bilet9\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T12:23:06.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bilet9\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Bilet9\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T12:22:46.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Bilet9\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Bilet9\\Bilet9\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Bilet9\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAwwFcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:11:36.577Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
